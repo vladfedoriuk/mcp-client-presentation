@@ -1,0 +1,14 @@
+{
+    "servers": {
+        "context7": {
+            "type": "stdio",
+            "args": [
+                "-y",
+                "@upstash/context7-mcp",
+                "--api-key",
+                "ctx7sk-f8d1f5e1-d3a0-4b61-8365-cdde38aefa52"
+            ],
+            "command": "npx"
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mcp-client",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.9.1",
+    "@slidev/theme-bricks": "^0.25.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "slidev-theme-unicorn": "^1.1.2",
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.57.0"
+  }
+}
